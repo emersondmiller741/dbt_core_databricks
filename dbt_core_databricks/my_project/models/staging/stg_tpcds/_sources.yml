@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: tpcds
+    description: "Databricks sample TPC-DS data"
+    database: samples
+    schema: tpcds_sf1
+    tables:
+      - name: customer
+      - name: item
+      - name: date_dim
+      - name: store_sales

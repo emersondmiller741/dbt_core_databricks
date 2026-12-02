@@ -1,0 +1,21 @@
+ my_project:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: workspace
+      schema: dbt_dev
+      host: dbc-50dabbc-0633.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/84e99bf2092c38f
+      token: 
+      threads: 2
+      connect_retries: 3
+    prod:
+      type: databricks
+      catalog: workspace
+      schema: analytics
+      host: dbc-50dabbc-0633.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/84e99b82092c38f
+      token: 
+      threads: 2
+      connect_retries: 3

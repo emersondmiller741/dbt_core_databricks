@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_tpcds__customer
+    columns:
+      - name: customer_key
+        data_tests: [unique, not_null]
+  - name: stg_tpcds__item
+    columns:
+      - name: item_key
+        data_tests: [unique, not_null]
+  - name: stg_tpcds__date_dim
+    columns:
+      - name: date_key
+        data_tests: [unique, not_null]

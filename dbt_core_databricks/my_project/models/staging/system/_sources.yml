@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: databricks_query
+    database: system
+    schema: query
+    tables:
+      - name: query_history
+        identifier: history
+
+  - name: databricks_billing
+    database: system
+    schema: billing
+    tables:
+      - name: billing_usage
+        identifier: usage
+      - name: billing_list_prices
+        identifier: list_prices
